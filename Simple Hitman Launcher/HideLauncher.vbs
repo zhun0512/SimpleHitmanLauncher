@@ -1,0 +1,1 @@
+CreateObject("Wscript.Shell").Run "SimpleHitmanLauncher.bat", 0, True
