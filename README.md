@@ -11,14 +11,6 @@ and automatically close PeacockPatcher.exe and Peacock's Server Console when clo
 Also configurable to turn this one off.
 PS. if HidePeacock is On and this option is Off, you'll have to maunally close Peacock via task manager. you have been warned.
 
-Information
-This mod files contains:
-.bat files x2
-.cmdfiles x1
-.vbs files x4
-.ini files x1
-.lnk files x1
-
 The IsGameRunning.bat files will close the following program:
 PeacockPatcher.exe
 Node.exe (This is the program what Peacock Server end up to be)
